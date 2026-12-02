@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+db.sqlite3
+.cache/
+.pytest_cache/
+
+# Original assessment input: not redistributed. Place it here to run
+# `python manage.py load_stations --rebuild` (see README).
+data/fuel-prices-for-be-assessment.csv

@@ -1,0 +1,47 @@
+{
+ "nominatim:ALBURGHVERMONTUSA": {
+  "label": "Alburgh, Grand Isle County, Vermont, 05440, United States",
+  "lat": 44.9267163,
+  "lon": -73.2853858
+ },
+ "nominatim:BAILEYVILLEMAINEUSA": {
+  "label": "Baileyville, Washington County, Maine, United States",
+  "lat": 45.1549515,
+  "lon": -67.4050134
+ },
+ "nominatim:CORINTHMAINEUSA": {
+  "label": "Corinth, Penobscot County, Maine, 04427, United States",
+  "lat": 45.0037427,
+  "lon": -69.0234445
+ },
+ "nominatim:DERBYVERMONTUSA": {
+  "label": "Derby, Orleans County, Vermont, United States",
+  "lat": 44.9474125,
+  "lon": -72.1339323
+ },
+ "nominatim:EASTLYMECONNECTICUTUSA": {
+  "label": "East Lyme, Southeastern Connecticut Planning Region, Connecticut, United States",
+  "lat": 41.3482141,
+  "lon": -72.2092951
+ },
+ "nominatim:JACUMBACALIFORNIAUSA": {
+  "label": "Jacumba, Jacumba Hot Springs, San Diego County, California, 91934, United States",
+  "lat": 32.6302081,
+  "lon": -116.1750008
+ },
+ "nominatim:PUEBLOOFACOMANEWMEXICOUSA": {
+  "label": "Pueblo of Acoma Historical Marker, Acoma Pueblo, Cibola County, New Mexico, United States",
+  "lat": 34.8960604,
+  "lon": -107.5819746
+ },
+ "nominatim:WILLINGTONCONNECTICUTUSA": {
+  "label": "Willington, Capitol Planning Region, Connecticut, 06279, United States",
+  "lat": 41.8757947,
+  "lon": -72.2642761
+ },
+ "nominatim:WILLOWBEACHARIZONAUSA": {
+  "label": "Willow Beach, Mohave County, Arizona, United States",
+  "lat": 35.8697801,
+  "lon": -114.6600654
+ }
+}
